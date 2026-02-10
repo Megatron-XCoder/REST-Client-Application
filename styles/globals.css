@@ -1,0 +1,4 @@
+/* Legacy file — main styles are in app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
